@@ -1,0 +1,20 @@
+{
+  "name": "socketsync",
+  "package": "socketsync",
+  "version": "1.0.0",
+  "title": "مكتبة socketsync للغة APL",
+  "description": "مكتبة socketsync للغة APL. كلمات عربية للغة APL تلف حزمة socketsync.",
+  "entry": "socketsync_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "socketsync"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "socketsync"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-socketsync"
+}
